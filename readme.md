@@ -32,6 +32,7 @@ Use the local office filesystem for:
 3. Read `docs/onboarding.md`
 4. Read `core/directives/CROSS_MODEL_HANDOFF.md`
 5. Use templates from `core/templates/`
+6. Check `core/dashboard/OPERATOR_DASHBOARD.md` for the current executive view
 
 ## Repo map
 
@@ -39,5 +40,5 @@ Use the local office filesystem for:
 docs/          -> human-readable system design and onboarding
 core/          -> directives, templates, schemas, audits
 adapters/      -> model-specific usage notes for Bela / Claude Code / Codex
+core/dashboard/-> current dashboard and seeded registry views
 ```
-
